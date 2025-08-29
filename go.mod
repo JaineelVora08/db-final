@@ -114,4 +114,4 @@ require (
 	lukechampine.com/blake3 v1.4.1 // indirect
 )
 
-replace github.com/libr-forum/Libr/core/crypto => /crypto
+replace github.com/libr-forum/Libr/core/crypto => ./crypto
